@@ -1,0 +1,18 @@
+//-----------------------------------------------------------------------------
+//  MISION 1: ESCAPE DEL BOSQUE
+//-----------------------------------------------------------------------------
+
+quest: 1
+name: ¡Huye del Bosque!
+icon: 87
+level: 1
+
+cat: Misiones Principales
+
+desc:
+Debo encontrar una salida de este extraño y oscuro bosque.
+/end
+
+obj:
+1- Escapar de este bosque
+/end
